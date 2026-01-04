@@ -88,7 +88,14 @@ def create_web_demo() -> "gr.Blocks":
     return demo
 
 
+
+import os
+os.environ["GRADIO_TEMP_DIR"] = "./gradio_tmp"
 def run_web_ui() -> None:
+    if os.environ.get("GRADIO_TEMP_DIR") is None:
+        # Placeholder for potential future improvements to temp dir handling
+        pass
+
     gradio_ipv6 = is_env_enabled("GRADIO_IPV6")
     gradio_share = is_env_enabled("GRADIO_SHARE")
     server_name = os.getenv("GRADIO_SERVER_NAME", "[::]" if gradio_ipv6 else "0.0.0.0")

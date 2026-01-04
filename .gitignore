@@ -175,6 +175,8 @@ om_cache/
 llamaboard_cache/
 llamaboard_config/
 saves/
+save_model/
+book/
 output/
 wandb/
 swanlog/

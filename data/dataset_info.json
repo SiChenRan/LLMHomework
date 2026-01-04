@@ -730,5 +730,8 @@
       "prompt": "content"
     },
     "folder": "python"
+  },
+  "my_huatuo": {
+    "file_name": "huatuo_train.json"
   }
 }
